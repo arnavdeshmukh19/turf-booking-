@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep reservation creation in authenticated server functions and enforce slot uniqueness in the database; never set payment to paid outside server verification.
+- Keep public turf discovery read-only for visitors, while turf administration and booking management require an authenticated admin role.
