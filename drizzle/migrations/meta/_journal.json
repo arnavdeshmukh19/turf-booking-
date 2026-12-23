@@ -1,5 +1,20 @@
 {
   "version": "7",
   "dialect": "postgresql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798040157013,
+      "tag": "0000_create_turfbook_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798040242603,
+      "tag": "0001_harden_turfbook_slot_visibility",
+      "breakpoints": true
+    }
+  ]
 }
