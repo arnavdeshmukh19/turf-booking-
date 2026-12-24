@@ -15,6 +15,13 @@
       "when": 1798040242603,
       "tag": "0001_harden_turfbook_slot_visibility",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798090775147,
+      "tag": "0002_allow_private_booking_history",
+      "breakpoints": true
     }
   ]
 }

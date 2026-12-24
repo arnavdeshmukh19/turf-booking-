@@ -6,4 +6,5 @@
 - [ ] Implement race-safe slot booking, booking history, and cancellation; keep payment pending until server verification.
 - [ ] Add admin venue and availability management and grant the first administrator role to the confirmed email after account signup.
 - [ ] Replace the clearly labeled Nashik sample listings with real venue inventory supplied or approved by the owner.
-- [ ] Integrate Razorpay checkout after the Razorpay account connection is available; verify payments on the server before marking bookings paid.
+- [ ] Keep Razorpay disconnected and checkout inactive until the owner explicitly asks to connect the Razorpay account.
+- [ ] After the owner asks to connect Razorpay, connect it, then implement checkout and server-verified payment updates.
